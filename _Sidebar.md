@@ -1,9 +1,10 @@
 - [bin/](https://github.com/ItamarShDev/jce-express-server/wiki/bin)
- - www
-- config/
-- public/
- - views/
-- routs/
-- views/
-- app.js
+ - [www](https://github.com/ItamarShDev/jce-express-server/wiki/www)
+- [config/](https://github.com/ItamarShDev/jce-express-server/wiki/config-folder)
+ - [config.json](https://github.com/ItamarShDev/jce-express-server/wiki/Config.json)
+- [public/](https://github.com/ItamarShDev/jce-express-server/wiki/Public-folder)
+ - [views/](https://github.com/ItamarShDev/jce-express-server/wiki/Views-folder-inside-Public)
+- [routs/](https://github.com/ItamarShDev/jce-express-server/wiki/Routes-folder)
+- [views/](https://github.com/ItamarShDev/jce-express-server/wiki/Views-Folder)
+- [app.js](https://github.com/ItamarShDev/jce-express-server/wiki/app.js)
 - package.json
