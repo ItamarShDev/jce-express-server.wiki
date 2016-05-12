@@ -1,4 +1,4 @@
-- bin/
+- [bin/](https://github.com/ItamarShDev/jce-express-server/wiki/bin)
  - www
 - config/
 - public/
