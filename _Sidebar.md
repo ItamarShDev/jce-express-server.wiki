@@ -1,9 +1,9 @@
-- /bin
+- bin/
  - www
-- config
-- public
- - views
-- routs
-- views
+- config/
+- public/
+ - views/
+- routs/
+- views/
 - app.js
 - package.json
